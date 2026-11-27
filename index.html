@@ -29,7 +29,8 @@
   .work:nth-child(1){animation-delay:.3s}.work:nth-child(2){animation-delay:.42s}.work:nth-child(3){animation-delay:.54s}
   a.work:hover{transform:translateY(-6px);border-color:#3a2a22}
   .shot{height:210px;position:relative;overflow:hidden}
-  .shot iframe{width:1280px;height:820px;border:0;transform:scale(.27);transform-origin:0 0;pointer-events:none}
+  .shot img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:transform .5s}
+  a.work:hover .shot img{transform:scale(1.04)}
   .shot.soon{display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:600;background:repeating-linear-gradient(45deg,#0d0f14 0 12px,#10131a 12px 24px)}
   .body{padding:20px 22px 24px}
   .body h3{font-size:20px}
@@ -49,7 +50,7 @@
 
   <div class="grid">
     <a class="work" href="detailing/index.html">
-      <div class="shot"><iframe src="detailing/index.html" loading="lazy" tabindex="-1" title="GLOSS LAB"></iframe></div>
+      <div class="shot"><img src="detailing/og.png" alt="GLOSS LAB" loading="lazy"></div>
       <div class="body">
         <h3>GLOSS LAB — детейлінг-студія</h3>
         <p>Сайт з онлайн-записом, особистим кабінетом клієнта та панеллю власника.</p>
@@ -57,7 +58,7 @@
       </div>
     </a>
     <a class="work" href="dental/index.html">
-      <div class="shot"><iframe src="dental/index.html" loading="lazy" tabindex="-1" title="SMILE ART — стоматологія"></iframe></div>
+      <div class="shot"><img src="dental/og.png" alt="SMILE ART — стоматологія" loading="lazy"></div>
       <div class="body">
         <h3>SMILE ART — стоматологія</h3>
         <p>Сайт клініки із записом до обраного лікаря, кабінетом пацієнта та розкладом для власника.</p>
@@ -65,7 +66,7 @@
       </div>
     </a>
     <a class="work" href="sto/index.html">
-      <div class="shot"><iframe src="sto/index.html" loading="lazy" tabindex="-1" title="MOTOR PRO — СТО"></iframe></div>
+      <div class="shot"><img src="sto/og.png" alt="MOTOR PRO — СТО" loading="lazy"></div>
       <div class="body">
         <h3>MOTOR PRO — СТО</h3>
         <p>Сайт автосервісу з онлайн-записом і перевіркою статусу ремонту за держномером.</p>
