@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Андрій Тимофійчук — портфоліо</title>
+<style>
+  :root{--bg:#07080b;--card:#12151c;--line:#1f2430;--text:#eef1f6;--muted:#8d95a5;--accent:#ff5a1f}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+  header{padding:90px 0 50px}
+  h1{font-size:clamp(36px,6vw,64px);letter-spacing:-1px;line-height:1.05;opacity:0;animation:up .8s forwards}
+  header p{color:var(--muted);font-size:18px;margin-top:14px;opacity:0;animation:up .8s .15s forwards}
+  @keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px;padding-bottom:80px}
+  .work{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .3s,border-color .3s;opacity:0;animation:up .8s forwards}
+  .work:nth-child(1){animation-delay:.3s}.work:nth-child(2){animation-delay:.42s}.work:nth-child(3){animation-delay:.54s}
+  a.work:hover{transform:translateY(-6px);border-color:#3a2a22}
+  .shot{height:210px;position:relative;overflow:hidden}
+  .shot iframe{width:1280px;height:820px;border:0;transform:scale(.27);transform-origin:0 0;pointer-events:none}
+  .shot.soon{display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:600;background:repeating-linear-gradient(45deg,#0d0f14 0 12px,#10131a 12px 24px)}
+  .body{padding:20px 22px 24px}
+  .body h3{font-size:20px}
+  .body p{color:var(--muted);font-size:14px;margin:6px 0 14px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tags span{font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:#c3c9d4}
+  footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  footer a{color:var(--text)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Андрій Тимофійчук</h1>
+    <p>Мої роботи</p>
+  </header>
+
+  <div class="grid">
+    <a class="work" href="detailing/index.html">
+      <div class="shot"><iframe src="detailing/index.html" loading="lazy" tabindex="-1" title="GLOSS LAB"></iframe></div>
+      <div class="body">
+        <h3>GLOSS LAB — детейлінг-студія</h3>
+        <p>Сайт з онлайн-записом, особистим кабінетом клієнта та панеллю власника.</p>
+        <div class="tags"><span>Анімації</span><span>Реєстрація</span><span>Онлайн-запис</span><span>Адмінка</span></div>
+      </div>
+    </a>
+    <a class="work" href="dental/index.html">
+      <div class="shot"><iframe src="dental/index.html" loading="lazy" tabindex="-1" title="SMILE ART — стоматологія"></iframe></div>
+      <div class="body">
+        <h3>SMILE ART — стоматологія</h3>
+        <p>Сайт клініки із записом до обраного лікаря, кабінетом пацієнта та розкладом для власника.</p>
+        <div class="tags"><span>Анімації</span><span>Реєстрація</span><span>Вибір лікаря</span><span>Адмінка</span></div>
+      </div>
+    </a>
+    <a class="work" href="sto/index.html">
+      <div class="shot"><iframe src="sto/index.html" loading="lazy" tabindex="-1" title="MOTOR PRO — СТО"></iframe></div>
+      <div class="body">
+        <h3>MOTOR PRO — СТО</h3>
+        <p>Сайт автосервісу з онлайн-записом і перевіркою статусу ремонту за держномером.</p>
+        <div class="tags"><span>Анімації</span><span>Реєстрація</span><span>Статус ремонту</span><span>Адмінка</span></div>
+      </div>
+    </a>
+  </div>
+
+  <footer>
+    <span>© 2026 Андрій Тимофійчук · Хмельницький</span>
+    <!-- ЗАМІНИ на свій Telegram -->
+    <a href="https://t.me/YOUR_TELEGRAM">Telegram →</a>
+  </footer>
+</div>
+</body>
+</html>
